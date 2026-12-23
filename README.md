@@ -15,10 +15,9 @@ This project focuses on manual functional testing of the SauceDemo web applicati
 ## Modules Tested
 1. Login / Logout
 2. Product Listing
-3. Product Sorting
-4. Shopping Cart
-5. Checkout
-6. Order Confirmation
+3. Shopping Cart
+4. Checkout
+5. Order Confirmation
 
 ## Testing Activities
 - Functional Testing
