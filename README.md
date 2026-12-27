@@ -52,3 +52,5 @@ This project focuses on manual functional testing of the SauceDemo web applicati
 
 ## Important Note
 This project was performed as a manual testing practice project using the SauceDemo demo application. Testing was limited to Google Chrome on Windows 11.
+
+Git practical completed.
