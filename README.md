@@ -56,3 +56,4 @@ This project was performed as a manual testing practice project using the SauceD
 ## QA Documentation Update
 
 Updated QA documentation using a separate Git branch.
+Git practical completed.
